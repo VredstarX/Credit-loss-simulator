@@ -13,7 +13,7 @@ $$
 L = \sum_{i=1}^{n} \mathrm{EAD}_i \, \mathrm{LGD}_i \, D_i = \sum_{i=1}^{n} w_i D_i
 $$
 
-The expected loss is calculated as: 
+The expected loss is calculated as: \
 $$
 \mathbb{E}[L] = \sum_{i=1}^{n} w_i \, p_i
 $$
