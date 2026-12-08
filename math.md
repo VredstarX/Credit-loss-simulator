@@ -9,7 +9,9 @@ D_i in {0,1} is the default indicator. 1 if borrower i defaults, 0 otherwise. D_
 We can represent EAD and LGD as w_i, representing the loss in dollars if borrower i defaults. 
 
 
-
+$$
 L = \sum_{i=1}^{n} \mathrm{EAD}_i \, \mathrm{LGD}_i \, D_i = \sum_{i=1}^{n} w_i D_i
-
+$$
+$$
 \mathbb{E}[L] = \sum_{i=1}^{n} w_i \, p_i
+$$
